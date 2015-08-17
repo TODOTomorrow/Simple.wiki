@@ -1,6 +1,6 @@
 Рады приветствовать вас на странице проекта 'dev-elbrus-dsp-qnx650'
 
-[Как мне присоедениться к разработке?](#header1)<br>
+### 1.Как мне присоедениться к разработке?<br>
 
 Для разработки необходима <a href=https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx>Microsoft Visual studio</a>. Подойдет и Express Edition.
 Также, необходим фреймворк <a href=http://www.monogame.net/downloads/>Monogame</a>. Данный фреймворк интегрируется непосредственно в IDE. 
